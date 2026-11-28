@@ -11,20 +11,20 @@ I study how people use the sounds of speech to signal who they are, and how list
 
 Put simply, I study how we hear personality and identity in a voice, and why two people can come away hearing the same voice differently.
 
-Most of my research develops these questions through masculinity and sexual identity in Spanish. Andalusia has a well-known folk stereotype, the *pluma*, that gay men speak in a recognizably different way. I use that stereotype as a way into bigger questions about how speech signals gender, sexuality, and regional identity all at once. I work within third-wave sociolinguistics, which treats phonetic variation as a resource speakers use to build social identities in real time.
+Most of my research develops these questions through masculinity and sexual identity in Spanish. Spanish speakers widely use the term *pluma* for the features that lead listeners to identify a man as gay ([Jiménez-Bravo, Gonzalo, and Fernández Trinidad 2022](https://doi.org/10.31810/rsel.52.2.11)). I use that stereotype as a way into bigger questions about how speech signals gender, sexuality, and regional identity all at once. I work within third-wave sociolinguistics, which treats phonetic variation as a resource speakers use to build social identities in real time.
 
 A growing part of my work turns to learners. I ask what students of Spanish hear as socially meaningful, and how teaching, including course design with AI tools, shapes what they hear and use.
 
 ## Current Projects
 
 <div class="project-block" markdown="1">
-### Masculinity, Persona, and the *Pluma* Stereotype in Sevillian Spanish
+### Masculinity, Persona, and Gay-Sounding Speech in Seville
 
 <p class="project-status">Dissertation research</p>
 
-My dissertation investigates the *pluma* stereotype in Andalusian Spanish, the belief that gay men speak in a recognizably different way. My approach is performance-based. Participants produce speech in different persona conditions (baseline, gay-sounding, straight-sounding), so the speakers themselves show which phonetic features they associate with masculinity and sexual identity.
+My dissertation studies how men from Seville perform gay-sounding and straight-sounding speech. My approach is performance-based. Participants read the same texts in a baseline task, then as if trying to convince another person that they were gay, then as if trying to convince another person that they were heterosexual, so the speakers themselves show which phonetic features they associate with masculinity and sexual identity.
 
-A 2026 reanalysis that treats each speaker as the unit of analysis sharpened the main result. When asked to sound gay, LGBTQ+ speakers kept or increased the fully pronounced [s], the careful variant in a region where /s/ is usually aspirated or dropped. Most non-LGBTQ+ speakers reduced it. The same instruction produced different performances depending on who received it. The spectral quality of /s/ stayed the same, and vowels from the same recordings changed little.
+A 2026 reanalysis that treats each speaker as the unit of analysis sharpened the main result. In the gay-sounding task, LGBTQ+ speakers kept or increased the fully pronounced [s], the careful variant in a region where /s/ is often aspirated or dropped. Most non-LGBTQ+ speakers reduced it. The same instruction produced different performances depending on who received it. The spectral quality of /s/ showed no reliable change, and vowels from the same recordings changed little.
 
 <figure class="fig">
   <img src="/assets/images/figures/s-frication-persona.svg" alt="Slope chart of each speaker’s rate of fricated /s/ at baseline and in the gay-sounding persona. All five LGBTQ+ speakers stay level or rise. Six of the eight non-LGBTQ+ speakers fall, by up to 21 percentage points.">
@@ -38,9 +38,9 @@ A 2026 reanalysis that treats each speaker as the unit of analysis sharpened the
 
 This study flips the question from production to perception. Can native and non-native Spanish speakers tell who “sounds gay” from short audio clips, and do they rely on the same phonetic cues?
 
-Sixty participants (30 native, 30 non-native) complete two tasks, an identification task and a social trait attribution task, using stimuli from speakers performing baseline, gay, and straight persona conditions. The speaker pool includes Sevillian, Venezuelan, and Basque Spanish varieties, so I can also look at how regional dialect interacts with perceived identity.
+The design calls for sixty participants (30 native, 30 non-native), who complete two tasks, an identification task and a social trait attribution task, using stimuli from speakers performing baseline, gay, and straight persona conditions. The speaker pool includes Sevillian, Venezuelan, and Basque Spanish varieties, so I can also look at how regional dialect interacts with perceived identity.
 
-This project sits at the intersection of sociophonetics, second language acquisition, and queer linguistics, an area that has barely been explored.
+This project sits at the intersection of sociophonetics, second language acquisition, and queer linguistics.
 </div>
 
 <div class="project-block" markdown="1">
