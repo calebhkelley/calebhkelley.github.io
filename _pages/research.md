@@ -104,6 +104,8 @@ Kelley, C. H. Foundations of Spanish Phonetics and Phonology. Guest lecture for 
 
 ### Conference presentations
 
+Kelley, C. H. Who keeps the [s]? Group-specific /s/ in instructed gay and straight performances in Sevillian Spanish. SECOL 2027, Tampa, FL. (Accepted.)
+
 Kelley, C. H. Modeling prosodic variation in Spanish gay and straight personae. SECOL 2026, Atlanta, GA. (Accepted.)
 
 Kelley, C. H. Phonetic dimensions of gay-sounding speech in Spanish: Syllable-final /s/ variation and persona performance. LCUGA 2024, Athens, GA.
