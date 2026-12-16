@@ -11,7 +11,7 @@ I work with speech and text data from start to finish, from collecting and clean
 
 <div class="case">
   <h2>Pitch and performed persona in Seville</h2>
-  <p class="case__status">Manuscript under review</p>
+  <p class="case__status">Manuscript in revision after a revise-and-resubmit decision</p>
   <figure class="fig">
     <img src="/assets/images/figures/f0-persona-shift.svg" alt="Dot plot of each speaker’s mean F0 shift from baseline for 13 men from Seville. Gay-sounding shifts spread from about −1.6 to +4.7 semitones around a mean of +1.0. Straight-sounding shifts cluster between about −2.1 and +0.4 semitones around a mean of −0.8.">
     <figcaption>Each dot is one speaker’s average pitch shift from their baseline voice. Diamonds show the mean across speakers with a 95% confidence interval. 13 men from Seville.</figcaption>

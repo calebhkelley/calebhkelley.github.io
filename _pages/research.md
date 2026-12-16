@@ -72,7 +72,7 @@ This project turns to prosody, examining pitch accents and intonation patterns i
 
 ### Under review
 
-Kelley, C. H. (under review). *F0 in instructed gay-sounding and straight-sounding speech in Sevillian Spanish.*
+Kelley, C. H. (revise and resubmit). *F0 in instructed gay-sounding and straight-sounding speech in Sevillian Spanish.*
 
 ### In preparation and in progress
 
