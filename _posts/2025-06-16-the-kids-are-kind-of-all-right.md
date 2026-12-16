@@ -1,4 +1,5 @@
 ---
+published: false
 title: "The Kids Are Kind of All Right (But Please Read the Damn Syllabus)"
 date: 2025-06-16
 categories: [teaching, academia]
